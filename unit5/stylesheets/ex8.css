@@ -1,0 +1,7 @@
+body {
+  background-image: url("../images/credits.jpg");
+  background-repeat: repeat-x;
+  background-position: top;
+  padding-top: 660px; /* something something formatting, check exercise 7 */
+  font-family: Arial;
+}
